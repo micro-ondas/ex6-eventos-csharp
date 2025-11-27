@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventsEx6", "EventsEx6.csproj", "{9C2002A0-3C79-394E-3553-6D86C5D2B80A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9C2002A0-3C79-394E-3553-6D86C5D2B80A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C2002A0-3C79-394E-3553-6D86C5D2B80A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C2002A0-3C79-394E-3553-6D86C5D2B80A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C2002A0-3C79-394E-3553-6D86C5D2B80A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83B6DC46-662C-45D3-8B79-3FE51A31C47A}
+	EndGlobalSection
+EndGlobal
